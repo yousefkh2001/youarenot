@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BestEcomTools - Premium Tools Access</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #ffffff;
+            background: #0f172a;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .bg-gradient {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(99, 102, 241, 0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 40% 90%, rgba(236, 72, 153, 0.08) 0%, transparent 50%);
+            animation: morphing 20s ease-in-out infinite;
+            z-index: -2;
+        }
+
+        @keyframes morphing {
+            0%, 100% { transform: rotate(0deg) scale(1); }
+            33% { transform: rotate(120deg) scale(1.1); }
+            66% { transform: rotate(240deg) scale(0.9); }
+        }
+
+        .cyber-grid {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(99, 102, 241, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(99, 102, 241, 0.03) 1px, transparent 1px);
+            background-size: 80px 80px;
+            animation: grid-flow 30s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes grid-flow {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(80px, 80px); }
+        }
+
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #6366f1;
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: float-particle 15s linear infinite;
+        }
+
+        @keyframes float-particle {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.3;
+            }
+            90% {
+                opacity: 0.3;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .header {
+            position: relative;
+            padding: 50px 0 60px 0;
+            text-align: center;
+            border-bottom: 1px solid rgba(99, 102, 241, 0.1);
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(20px);
+        }
+
+        .header-glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(99, 102, 241, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: pulse-glow 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.5; }
+            50% { transform: translate(-50%, -50%) scale(1.3); opacity: 0.8; }
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            font-size: 3.5rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 30px rgba(99, 102, 241, 0.5);
+            position: relative;
+            z-index: 1;
+            margin-bottom: 20px;
+        }
+
+        .logo-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            box-shadow: 0 15px 40px rgba(99, 102, 241, 0.4);
+            border: 3px solid rgba(255, 255, 255, 0.1);
+            animation: logo-pulse 3s ease-in-out infinite;
+
+        @keyframes float-glow {
+            0%, 100% { 
+                transform: translate(0, 0) scale(1); 
+                opacity: 0.8; 
+            }
+            50% { 
+                transform: translate(15px, -10px) scale(1.1); 
+                opacity: 0.5; 
+            }
+        }
+
+        @keyframes rotate-accent {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes logo-glow-pulse {
+            0%, 100% { 
+                transform: translate(-50%, -50%) scale(1); 
+                opacity: 0.6; 
+            }
+            50% { 
+                transform: translate(-50%, -50%) scale(1.2); 
+                opacity: 0.3; 
+            }
+        }
+            overflow: hidden;
+        }
+
+        .logo-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        @keyframes logo-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .logo-text {
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header-subtitle {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.7);
+            font-weight: 500;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #6366f1;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .controls {
+            max-width: 1400px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .search-container {
+            position: relative;
+            flex: 1;
+            max-width: 500px;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 16px 50px 16px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(99, 102, 241, 0.2);
+            border-radius: 50px;
+            color: #fff;
+            font-size: 16px;
+            outline: none;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .search-box:focus {
+            border-color: #6366f1;
+            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .search-icon {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #6366f1;
+            font-size: 20px;
+        }
+
+        .view-toggle {
+            display: flex;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 4px;
+            backdrop-filter: blur(10px);
+        }
+
+        .view-btn {
+            padding: 12px 16px;
+            background: none;
+            border: none;
+            color: rgba(255, 255, 255, 0.7);
+            cursor: pointer;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-size: 16px;
+        }
+
+        .view-btn.active {
+            background: #6366f1;
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+        }
+
+        .categories {
+            max-width: 1400px;
+            margin: 0 auto 40px auto;
+            padding: 0 20px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .category-btn {
+            padding: 12px 24px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            color: rgba(255, 255, 255, 0.7);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .category-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .category-btn:hover::before {
+            left: 100%;
+        }
+
+        .category-btn.active,
+        .category-btn:hover {
+            background: rgba(99, 102, 241, 0.2);
+            border-color: #6366f1;
+            color: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+        }
+
+        .tools-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px 60px 20px;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .tools-grid.list-view {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .tool-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: 20px;
+            padding: 30px;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .tool-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, rgba(99, 102, 241, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: #6366f1;
+            box-shadow: 0 25px 50px rgba(99, 102, 241, 0.2);
+        }
+
+        .tool-card:hover::before {
+            opacity: 1;
+        }
+
+        .tool-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.tool-icon {
+    width: 140px;
+    height: 140px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    margin: 0 auto 25px auto; 
+    flex-shrink: 0;
+}
+
+        .tool-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 18px;
+        }
+
+        .tool-card:hover .tool-icon {
+            transform: scale(1.1) rotate(5deg);
+            border-color: #6366f1;
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+        }
+
+        .tool-info {
+    margin-top: 15px;
+}
+        .tool-info h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.tool-category {
+    font-size: 0.95rem;
+    color: #6366f1;
+    font-weight: 600;
+    text-align: center;
+}
+
+        .tool-description {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .tool-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .tool-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #10b981;
+            animation: pulse-dot 2s infinite;
+        }
+
+        .status-dot.maintenance {
+            background: #f59e0b;
+        }
+
+        .status-dot.offline {
+            background: #ef4444;
+        }
+
+        @keyframes pulse-dot {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+        }
+
+        .tool-badge {
+            padding: 6px 12px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: #fff;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .tool-badge.premium {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+        }
+
+        .tool-badge.new {
+            background: linear-gradient(135deg, #10b981, #059669);
+            animation: glow-pulse 2s ease-in-out infinite;
+        }
+
+        .tool-badge.ai {
+            background: linear-gradient(135deg, #8b5cf6, #ec4899);
+        }
+
+        .tool-badge.design {
+            background: linear-gradient(135deg, #06b6d4, #0891b2);
+        }
+
+        .tool-badge.video {
+            background: linear-gradient(135deg, #f97316, #ea580c);
+        }
+
+        @keyframes glow-pulse {
+            0%, 100% { box-shadow: 0 0 15px rgba(16, 185, 129, 0.4); }
+            50% { box-shadow: 0 0 25px rgba(16, 185, 129, 0.7); }
+        }
+
+        .tool-card.premium {
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            background: rgba(245, 158, 11, 0.02);
+        }
+
+        .tool-card.premium::before {
+            background: radial-gradient(circle at center, rgba(245, 158, 11, 0.1) 0%, transparent 70%);
+        }
+
+        .tool-card.premium:hover {
+            border-color: #f59e0b;
+            box-shadow: 0 25px 50px rgba(245, 158, 11, 0.2);
+        }
+
+        .quick-actions {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .tool-card:hover .quick-actions {
+            opacity: 1;
+        }
+
+        .quick-btn {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: rgba(0, 0, 0, 0.3);
+            border: none;
+            color: #fff;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .quick-btn:hover {
+            background: #6366f1;
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 1200px) {
+            .tools-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 25px;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .tools-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2.5rem;
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .controls {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .tools-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .categories {
+                gap: 10px;
+            }
+
+            .category-btn {
+                padding: 10px 16px;
+                font-size: 0.9rem;
+            }
+
+             .tool-icon {
+        width: 120px;
+        height: 120px;
+        font-size: 50px;
+    }
+        }
+        @media (max-width: 480px) {
+    .tool-icon {
+        width: 100px;
+        height: 100px;
+        font-size: 40px;
+    }
+}
+
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(99, 102, 241, 0.1);
+            border-top: 3px solid #6366f1;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-glow"></div>
+        <div class="header-corner-glow-left" style="position: absolute; top: -20px; left: -50px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(139, 92, 246, 0.1) 0%, transparent 60%); border-radius: 50%; animation: float-glow 8s ease-in-out infinite;"></div>
+        <div class="header-corner-glow-right" style="position: absolute; top: -30px; right: -40px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(236, 72, 153, 0.12) 0%, transparent 65%); border-radius: 50%; animation: float-glow 10s ease-in-out infinite reverse;"></div>
+        <div class="header-accent-circle" style="position: absolute; bottom: 30px; left: 15%; width: 80px; height: 80px; border: 2px solid rgba(99, 102, 241, 0.2); border-radius: 50%; animation: rotate-accent 15s linear infinite;"></div>
+        <div class="header-logo-glow" style="position: absolute; top: 35%; left: 50%; transform: translate(-50%, -50%); width: 250px; height: 250px; background: radial-gradient(circle, rgba(99, 102, 241, 0.08) 0%, transparent 70%); border-radius: 50%; animation: logo-glow-pulse 5s ease-in-out infinite; z-index: 0;"></div>
+        <div class="logo">
+            <div class="logo-icon">
+                <img src="https://scontent.fblj1-2.fna.fbcdn.net/v/t39.30808-6/535613864_122135449214815870_1913890149385569999_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=03sVlibvnJoQ7kNvwG6p0Xj&_nc_oc=AdnN_kEJCvpxzCTXQkLDV3Crywr1VGFRvvR6UcnYk9dHihwaiyRisgaBnyjLSRUgrDI&_nc_zt=23&_nc_ht=scontent.fblj1-2.fna&_nc_gid=PDqMi1QXBG1E2T3U4T41fg&oh=00_AfZoe1kJEDmGep39ClJB1_W4VgOuKxyZwmzHxUI6ldJh5Q&oe=68BE9267" alt="EcomToolsArab">
+            </div>
+            <div class="logo-text">BestEcomTools</div>
+        </div>
+        <p class="header-subtitle">Premium Tools Access Dashboard</p>
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-number" id="toolCount">22+</span>
+                <span class="stat-label">Tools</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Uptime</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">∞</span>
+                <span class="stat-label">Usage</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">Premium</span>
+                <span class="stat-label">Access</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="controls">
+        <div class="search-container">
+            <input type="text" class="search-box" id="searchBox" placeholder="Search tools...">
+            <div class="search-icon">🔍</div>
+        </div>
+        <div class="view-toggle">
+            <button class="view-btn active" data-view="grid">⊞</button>
+            <button class="view-btn" data-view="list">☰</button>
+        </div>
+    </div>
+
+    <div class="categories" id="categories">
+        <!-- Categories will be populated by JavaScript -->
+    </div>
+
+    <div class="tools-container">
+        <div class="tools-grid" id="toolsGrid">
+            <!-- Tools will be populated by JavaScript -->
+        </div>
+    </div>
+
+    <script>
+
+        const TOOLS_DATA = [
+            {
+                id: 'minea',
+                name: 'Minea',
+                logo: 'https://raw.githubusercontent.com/yousefkh2001/icons/refs/heads/main/icons/minea.png',
+                category: 'Ad Spy',
+                description: 'Advanced Facebook and TikTok ad spy tool with millions of ads database.',
+                url: 'https://app.minea.com/en/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'adheart',
+                name: 'Adheart',
+                logo: 'https://github.com/yousefkh2001/icons/blob/main/icons/adheart.png?raw=true',
+                category: 'Ad Spy',
+                description: 'Powerful ad intelligence platform for finding winning advertisements.',
+                url: 'https://www.henull.com/auth/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'adspy',
+                name: 'AdSpy',
+                logo: 'https://ecomtoolsarab.com/images/icons/adspy.png',
+                category: 'Ad Spy',
+                description: 'Largest searchable database of Facebook ads with advanced filtering.',
+                url: 'https://app.adspy.com/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'winninghunter',
+                name: 'WinningHunter',
+                logo: 'https://ecomtoolsarab.com/images/icons/winninghunter.png',
+                category: 'Product Research',
+                description: 'Discover winning products and analyze competitor strategies.',
+                url: 'https://app.winninghunter.com/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+    id: 'pipiads',
+    name: 'Pipiads',
+    logo: 'https://ecomtoolsarab.com/images/icons/pipiads.png',
+    category: 'Ad Spy',
+    description: 'TikTok and Facebook ad library with creative insights.',
+    url: 'https://www.pipiads.com/es/login',  
+    status: 'online',
+    badge: 'SPY'
+},
+{
+    id: 'pipiads2',
+    name: 'Pipiads 2',
+    logo: 'https://ecomtoolsarab.com/images/icons/pipiads.png',
+    category: 'Ad Spy',
+    description: 'TikTok and Facebook ad library with creative insights.',
+    url: 'https://www.pipiads.com/fr/login',  
+    status: 'online',
+    badge: 'SPY'
+},
+            {
+                id: 'kalodata',
+                name: 'KaloData',
+                logo: 'https://ecomtoolsarab.com/images/icons/kalodata.png',
+                category: 'Product Research',
+                description: 'TikTok Shop analyzer and product research platform.',
+                url: 'https://www.kalodata.com/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'shophunter',
+                name: 'ShopHunter',
+                logo: 'https://ecomtoolsarab.com/images/icons/shophunter.png',
+                category: 'Product Research',
+                description: 'Shopify store analyzer and product research platform.',
+                url: 'https://app.shophunter.io/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'dropispy',
+                name: 'Dropispy',
+                logo: 'https://ecomtoolsarab.com/images/icons/dropispy.png',
+                category: 'Product Research',
+                description: 'Find winning products and analyze dropshipping stores.',
+                url: 'https://app.dropispy.com/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'fishaudio',
+                name: 'FishAudio',
+                logo: 'https://ecomtoolsarab.com/images/icons/fishaudio.png',
+                category: 'Voice',
+                description: 'Advanced AI voice generation and text-to-speech.',
+                url: 'https://fish.audio/auth/',
+                status: 'online',
+                badge: 'AI'
+            },
+            {
+                id: 'adsparo',
+                name: 'AdSparo',
+                logo: 'https://ecomtoolsarab.com/images/icons/adsparo.png',
+                category: 'Ad Spy',
+                description: 'Social media advertising intelligence platform.',
+                url: 'https://adsparo.com/overview/login.php',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'dropship',
+                name: 'Dropship',
+                logo: 'https://ecomtoolsarab.com/images/icons/dropship.png',
+                category: 'Ad Spy',
+                description: 'TikTok ads and Shopify dropshipping product analysis.',
+                url: 'https://app.dropship.io/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'ppspy',
+                name: 'PPSPY',
+                logo: 'https://ecomtoolsarab.com/images/icons/ppspy.png',
+                category: 'Ad Spy',
+                description: 'TikTok ads and Shopify dropshipping product analysis.',
+                url: 'https://app.ppspy.com/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'futurelib',
+                name: 'Futurelib',
+                logo: 'https://ecomtoolsarab.com/images/icons/futurelib.png',
+                category: 'AI Tools',
+                description: 'AI-powered market insights and trend predictions.',
+                url: 'https://futurelib.shophunter.io/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'foreplay',
+                name: 'Foreplay',
+                logo: 'https://ecomtoolsarab.com/images/icons/foreplay.png',
+                category: 'Creative',
+                description: 'Ad creative inspiration and marketing intelligence.',
+                url: 'https://app.foreplay.co/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+    id: 'adscalp',
+    name: 'Adscalp',
+    logo: 'https://ecomtoolsarab.com/images/icons/adscalp.png',
+    category: 'Ad Spy',
+    description: 'Advanced ad scaling and performance analytics platform.',
+    url: 'https://adscalp.com/ads',
+    status: 'online',
+    badge: 'SPY'
+},
+{
+    id: 'denote',
+    name: 'Denote',
+    logo: 'https://ecomtoolsarab.com/images/icons/denote.png',
+    category: 'Creative',
+    description: 'Creative collaboration and ad annotation platform.',
+    url: 'https://denote.net/user/login',
+    status: 'online',
+    badge: 'Creative'
+},
+{
+    id: 'gethookd',
+    name: 'GetHookd',
+    logo: 'https://ecomtoolsarab.com/images/icons/gethookd.png',
+    category: 'AI Tools',
+    description: 'AI-powered copywriting and marketing content generator.',
+    url: 'https://app.gethookd.ai/login',
+    status: 'online',
+    badge: 'AI'
+},
+            {
+                id: 'sellthetrend',
+                name: 'Sell The Trend',
+                logo: 'https://ecomtoolsarab.com/images/icons/sellthetrend.png',
+                category: 'Product Research',
+                description: 'All-in-one dropshipping product research platform.',
+                url: 'https://www.sellthetrend.com/login',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'nichescraper',
+                name: 'NicheScraper',
+                logo: 'https://ecomtoolsarab.com/images/icons/nichescraper.png',
+                category: 'Product Research',
+                description: 'Find profitable niches and trending products.',
+                url: 'https://nichescraper.com/login.php',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+                id: 'peeksta',
+                name: 'Peeksta',
+                logo: 'https://ecomtoolsarab.com/images/icons/peeksta.png',
+                category: 'Social Media',
+                description: 'Instagram analytics and competitor research tool.',
+                url: 'https://app.peeksta.com/dashboard',
+                status: 'online',
+                badge: 'SPY'
+            },
+            {
+    id: 'shopplus',
+    name: 'ShopPlus',
+    logo: 'https://ecomtoolsarab.com/images/icons/shoplus.png',
+    category: 'Product Research',
+    description: 'Advanced Shopify store analysis and product research.',
+    url: 'https://www.shoplus.net/login',
+    status: 'online',
+    badge: 'SPY'
+},
+            {
+                id: 'chatgpt',
+                name: 'ChatGPT Plus',
+                logo: 'https://ecomtoolsarab.com/images/icons/chatgpt.png',
+                category: 'AI Tools',
+                description: 'Advanced AI assistant for content creation and analysis.',
+                url: 'https://chatgpt.com/',
+                status: 'online',
+                badge: 'AI'
+            },
+            {
+                id: 'runway',
+                name: 'Runway ML',
+                logo: 'https://ecomtoolsarab.com/images/icons/runway.png',
+                category: 'AI Tools',
+                description: 'AI-powered video editing and content generation.',
+                url: 'https://app.runwayml.com/',
+                status: 'online',
+                badge: 'AI'
+            },
+            {
+    id: 'submagic',
+    name: 'Submagic',
+    logo: 'https://ecomtoolsarab.com/images/icons/submagic.png',
+    category: 'Video Editing',
+    description: 'AI-powered video subtitle and caption generation.',
+    url: 'https://app.submagic.co/login',
+    status: 'online',
+    badge: 'AI'
+},
+            {
+                id: 'canva',
+                name: 'Canva Pro',
+                logo: 'https://ecomtoolsarab.com/images/icons/canva.png',
+                category: 'Design',
+                description: 'Professional design platform with premium templates.',
+                url: 'https://www.canva.com/login',
+                status: 'online',
+                badge: 'Design'
+            },
+            {
+                id: 'capcut',
+                name: 'CapCut Pro',
+                logo: 'https://ecomtoolsarab.com/images/icons/capcut.png',
+                category: 'Video Editing',
+                description: 'Professional video editing with advanced features.',
+                url: 'https://capcut.com/login',
+                status: 'online',
+                badge: 'Video'
+            },
+            {
+                id: 'playht',
+                name: 'Play.HT',
+                logo: 'https://ecomtoolsarab.com/images/icons/playht.png',
+                category: 'Voice',
+                description: 'Advanced AI voice generation and text-to-speech.',
+                url: 'https://play.ht/login',
+                status: 'online',
+                badge: 'AI'
+            },{
+    id: 'rankerfox',
+    name: 'RankerFox',
+    logo: 'https://ecomtoolsarab.com/images/icons/rankerfox.png',
+    category: 'SEO',
+    description: 'Advanced SEO ranking tools and keyword research platform.',
+    url: 'https://rankerfox.com/login',
+    status: 'online',
+    badge: 'SEO'
+},
+{
+    id: 'groupbuyseotools',
+    name: 'GroupBuy SEO Tools',
+    logo: 'https://ecomtoolsarab.com/images/icons/groupbuyseotools.png',
+    category: 'SEO',
+    description: 'Premium SEO tools and software.',
+    url: 'https://www.groupbuyseotools.org/amember/login',
+    status: 'online',
+    badge: 'SEO'
+}
+
+        ];
+
+        const CATEGORIES = [
+            { id: 'all', name: 'All Tools', icon: '🌟' },
+            { id: 'Ad Spy', name: 'Ad Spy', icon: '🕵️' },
+            { id: 'Product Research', name: 'Product Research', icon: '📊' },
+            { id: 'AI Tools', name: 'AI Tools', icon: '🤖' },
+            { id: 'Design', name: 'Design', icon: '🎨' },
+            { id: 'Video Editing', name: 'Video Editing', icon: '🎬' },
+            { id: 'Creative', name: 'Creative', icon: '✨' },
+            { id: 'Social Media', name: 'Social Media', icon: '📱' },
+            { id: 'Voice', name: 'Voice', icon: '🎤' }
+        ];
+
+        let currentCategory = 'all';
+        let currentView = 'grid';
+        let searchQuery = '';
+
+const sdfjhsgkjt = {
+    'main': {
+        name: 'Best Ecomtools',
+        description: '30+ Tool1 Subscription',
+        buildRef: '493.12',
+        indicator: '🔥 MAIN PROFILE',
+        color: '#6366f1'
+    },
+    'cookie_sync': {
+        name: 'Secondary SPY Tools',
+        description: 'Product Research & Ad Spy Tools',
+        buildRef: '532.36',
+        indicator: '🏆 SECONDARY PROFILE',
+        color: '#f59e0b'
+    },
+    'seo': {
+        name: 'SEO Tools',
+        description: 'SEO, AI & Editing Tools',
+        buildRef: '502.33',
+        indicator: '📈 SEO TOOLS PROFILE',
+        color: '#10b981'
+    }
+};
+
+const sdfsjrtg = {
+    'main': {
+        allowedTools: [
+            'minea', 'adheart', 'adspy', 'winninghunter', 'pipiads', 'kalodata', 'shophunter', 'dropispy', 'fishaudio', 'adsparo',
+            'dropship', 'ppspy', 'futurelib', 'foreplay', 'adscalp', 'denote', 'gethookd', 'sellthetrend', 'nichescraper', 'peeksta',
+            'shopplus', 'chatgpt', 'runway', 'submagic', 'canva', 'capcut', 'playht', 'rankerfox', 'groupbuyseotools',
+
+        ]
+    },
+    'cookie_sync': {
+        allowedTools: [
+            
+        ]
+    },
+    'seo': {
+        allowedTools: [
+            'rankerfox', 'groupbuyseotools', 'canva', 
+            'capcut', 
+        ]
+    }
+};
+
+function abc9def2() {
+    const userAgent = navigator.userAgent;
+
+    for (const [profileId, config] of Object.entries(sdfjhsgkjt)) {
+        if (userAgent.includes(`AppleWebKit/${config.buildRef}`)) {
+            return profileId;
+        }
+    }
+
+    if (userAgent.includes('winninghunter') || userAgent.includes('WinningHunter')) {
+        return 'cookie_sync';
+    }
+
+    if (userAgent.includes('seo') || userAgent.includes('SEO')) {
+        return 'seo';
+    }
+
+    return 'main';
+}
+
+let currentProfile = abc9def2();
+let currentProfileConfig = sdfjhsgkjt[currentProfile];
+let currentToolAccess = sdfsjrtg[currentProfile];
+
+        function init() {
+           updateHeaderForProfile();
+            renderCategories();
+            gghhhi4jkl7sdsdfhj();
+            bindEvents();
+            updateToolCount();
+
+        }
+
+        function renderCategories() {
+            const categoriesContainer = document.getElementById('categories');
+            categoriesContainer.innerHTML = '';
+
+            CATEGORIES.forEach(category => {
+                const btn = document.createElement('button');
+                btn.className = `category-btn ${category.id === currentCategory ? 'active' : ''}`;
+                btn.innerHTML = `${category.icon} ${category.name}`;
+                btn.onclick = () => filterByCategory(category.id);
+                categoriesContainer.appendChild(btn);
+            });
+        }
+
+        function filterByCategory(categoryId) {
+            currentCategory = categoryId;
+            renderCategories();
+            gghhhi4jkl7sdsdfhj();
+        }
+
+function updateHeaderForProfile() {
+    document.querySelector('.logo-text').textContent = currentProfileConfig.name;
+    document.querySelector('.header-subtitle').textContent = currentProfileConfig.description;
+
+    let toolCount = TOOLS_DATA.length;
+    if (currentToolAccess.allowedTools !== 'all') {
+        toolCount = currentToolAccess.allowedTools.length;
+    }
+    document.getElementById('toolCount').textContent = toolCount + '+';
+
+    const existingIndicator = document.querySelector('.profile-indicator');
+    if (existingIndicator) existingIndicator.remove();
+
+    const indicator = document.createElement('div');
+    indicator.className = 'profile-indicator';
+    indicator.innerHTML = `
+        <div style="
+            position: fixed; 
+            top: 20px; 
+            left: 20px; 
+            background: ${currentProfileConfig.color};
+            color: white; 
+            padding: 10px 20px; 
+            border-radius: 25px;
+            font-size: 13px; 
+            font-weight: bold; 
+            z-index: 1000;
+            box-shadow: 0 4px 15px ${currentProfileConfig.color}40;
+            border: 2px solid ${currentProfileConfig.color};
+            animation: pulse-glow 3s ease-in-out infinite;
+        ">
+            ${currentProfileConfig.indicator}
+        </div>
+        <style>
+            @keyframes pulse-glow {
+                0%, 100% { 
+                    transform: scale(1); 
+                    box-shadow: 0 4px 15px ${currentProfileConfig.color}40; 
+                }
+                50% { 
+                    transform: scale(1.05); 
+                    box-shadow: 0 6px 25px ${currentProfileConfig.color}60; 
+                }
+            }
+        </style>
+    `;
+    document.body.appendChild(indicator);
+
+}
+
+function gghhhi4jkl7sdsdfhj() {
+    const toolsGrid = document.getElementById('toolsGrid');
+    toolsGrid.innerHTML = '<div class="loading"><div class="loading-spinner"></div></div>';
+
+    setTimeout(() => {
+        let filteredTools = TOOLS_DATA;
+
+        if (currentToolAccess.allowedTools !== 'all') {
+            const originalCount = filteredTools.length;
+            filteredTools = filteredTools.filter(tool => 
+                currentToolAccess.allowedTools.includes(tool.id)
+            );
+        } else {
+        }
+
+        if (currentCategory !== 'all') {
+            filteredTools = filteredTools.filter(tool => tool.category === currentCategory);
+        }
+
+        if (searchQuery) {
+            filteredTools = filteredTools.filter(tool =>
+                tool.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                tool.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                tool.category.toLowerCase().includes(searchQuery.toLowerCase())
+            );
+        }
+
+        toolsGrid.innerHTML = '';
+        toolsGrid.className = `tools-grid ${currentView === 'list' ? 'list-view' : ''}`;
+
+        if (filteredTools.length === 0) {
+            toolsGrid.innerHTML = `
+                <div style="grid-column: 1 / -1; text-align: center; padding: 60px 20px; color: rgba(255,255,255,0.5);">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🔍</div>
+                    <h3>No tools available for ${currentProfileConfig.name}</h3>
+                    <p>This profile has access to ${currentToolAccess.allowedTools === 'all' ? 'all tools' : currentToolAccess.allowedTools.length + ' specific tools'}</p>
+                </div>
+            `;
+            return;
+        }
+
+        filteredTools.forEach(tool => {
+            const toolCard = ghi4jkl7sdsdfhj(tool);
+            toolsGrid.appendChild(toolCard);
+        });
+    }, 300);
+}
+
+        function ghi4jkl7sdsdfhj(tool) {
+            const card = document.createElement('div');
+            card.className = `tool-card ${tool.isPremium ? 'premium' : ''}`;
+            card.onclick = () => ghi4jkl7sd(tool);
+
+            const statusClass = tool.status === 'maintenance' ? 'maintenance' : 
+                               tool.status === 'offline' ? 'offline' : '';
+
+            const logoElement = tool.logo ? 
+                `<img src="${tool.logo}" alt="${tool.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                 <div style="display: none; font-size: 32px;">🔧</div>` :
+                `<div style="font-size: 32px;">🔧</div>`;
+
+            card.innerHTML = `
+                <div class="quick-actions">
+                    <button class="quick-btn" onclick="event.stopPropagation(); copyToolUrl('${tool.url}')" title="Copy URL">📋</button>
+                    <button class="quick-btn" onclick="event.stopPropagation(); openTool(${JSON.stringify(tool).replace(/"/g, '&quot;')})" title="Open Tool">🔗</button>
+                </div>
+
+                <div class="tool-header">
+                    <div class="tool-icon">${logoElement}</div>
+                    <div class="tool-info">
+                        <h3>${tool.name}</h3>
+                        <div class="tool-category">${tool.category}</div>
+                    </div>
+                </div>
+
+                <div class="tool-description">${tool.description}</div>
+
+                <div class="tool-footer">
+                    <div class="tool-status">
+                        <div class="status-dot ${statusClass}"></div>
+                        ${tool.status.charAt(0).toUpperCase() + tool.status.slice(1)}
+                    </div>
+                    ${tool.badge ? `<div class="tool-badge ${tool.badge.toLowerCase()}">${tool.badge}</div>` : ''}
+                </div>
+            `;
+
+            return card;
+        }
+
+function ghi4jkl7sd(tool) {
+    console.log('🔐 Opening kiosk for:', tool.name);
+
+    let dashboardTabOpened = false;
+    let lastMessageTime = 0;
+
+    const kioskWindow = window.open(
+        tool.url,
+        'ECOM_KIOSK_' + Date.now(),
+        `fullscreen=yes,location=no,menubar=no,toolbar=no,status=no,scrollbars=yes,resizable=no,directories=no,addressbar=no,width=${screen.availWidth},height=${screen.availHeight},left=0,top=0`
+    );
+
+    if (kioskWindow) {
+        kioskWindow.focus();
+
+        const injectButton = () => {
+            try {
+                console.log('🔧 Attempting to inject kiosk button...');
+
+                if (kioskWindow.document.getElementById('ecom-persistent-kiosk-button')) {
+                    console.log('✅ Button already exists');
+                    return;
+                }
+
+                const button = kioskWindow.document.createElement('div');
+                button.id = 'ecom-persistent-kiosk-button';
+                button.innerHTML = `
+                    <div style="
+                        position: fixed !important;
+                        top: 20px !important;
+                        right: 20px !important;
+                        background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;
+                        color: white !important;
+                        padding: 12px 20px !important;
+                        border-radius: 25px !important;
+                        font-family: Arial, sans-serif !important;
+                        font-size: 13px !important;
+                        font-weight: 600 !important;
+                        cursor: pointer !important;
+                        z-index: 2147483647 !important;
+                        box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3) !important;
+                        transition: all 0.3s ease !important;
+                        user-select: none !important;
+                        display: flex !important;
+                        align-items: center !important;
+                        gap: 8px !important;
+                        border: none !important;
+                        outline: none !important;
+                    " onclick="parent.postMessage({type: 'SWITCH_TO_NORMAL', url: window.location.href}, '*')">
+                        <div style="
+                            width: 8px !important;
+                            height: 8px !important;
+                            background: #10b981 !important;
+                            border-radius: 50% !important;
+                        "></div>
+                        <span>🔒 Secure Kiosk</span>
+                        <span style="opacity: 0.7 !important;">→ Normal</span>
+                    </div>
+                `;
+
+                kioskWindow.document.body.appendChild(button);
+                console.log('✅ Kiosk button injected successfully');
+
+                const buttonDiv = button.querySelector('div');
+                buttonDiv.addEventListener('mouseover', () => {
+                    buttonDiv.style.transform = 'translateY(-2px)';
+                    buttonDiv.style.boxShadow = '0 8px 30px rgba(99, 102, 241, 0.4)';
+                });
+
+                buttonDiv.addEventListener('mouseout', () => {
+                    buttonDiv.style.transform = 'translateY(0px)';
+                    buttonDiv.style.boxShadow = '0 4px 20px rgba(99, 102, 241, 0.3)';
+                });
+
+            } catch (error) {
+                console.error('❌ Failed to inject button:', error);
+            }
+        };
+
+        setTimeout(injectButton, 100);
+
+        kioskWindow.addEventListener('load', injectButton);
+
+        kioskWindow.addEventListener('DOMContentLoaded', injectButton);
+
+        let attemptCount = 0;
+        const retryInterval = setInterval(() => {
+            attemptCount++;
+            if (attemptCount > 10) {
+                clearInterval(retryInterval);
+                console.log('⚠️ Stopped trying to inject button after 10 attempts');
+                return;
+            }
+
+            try {
+                if (kioskWindow.document.body && !kioskWindow.document.getElementById('ecom-persistent-kiosk-button')) {
+                    injectButton();
+                }
+            } catch (error) {
+                console.log(`⚠️ Injection attempt ${attemptCount} failed:`, error.message);
+            }
+        }, 1000);
+
+window.addEventListener('message', (event) => {
+    if (event.data.type === 'OPEN_NORMAL_TAB') {
+        console.log('🔄 TOOLS: Opening normal tab for:', event.data.url);
+
+        window.open(event.data.url, '_blank');
+
+        if (event.source && event.source.close) {
+            event.source.close();
+        }
+    }
+});
+
+        kioskWindow.addEventListener('beforeunload', () => {
+            clearInterval(retryInterval);
+        });
+
+        const messageHandler = (event) => {
+            if (event.data.type === 'LOGIN_COMPLETED') {
+                const currentTime = Date.now();
+
+                if (dashboardTabOpened || currentTime - lastMessageTime < 2000) {
+                    console.log('⚠️ Duplicate message ignored');
+                    return;
+                }
+
+                dashboardTabOpened = true;
+                lastMessageTime = currentTime;
+                window.removeEventListener('message', messageHandler);
+
+                try {
+                    const button = kioskWindow.document.getElementById('ecom-persistent-kiosk-button');
+                    if (button) {
+                        const span = button.querySelector('span');
+                        if (span) {
+                            span.textContent = '✅ Login Success';
+                        }
+                    }
+                } catch (error) {
+                    console.log('⚠️ Could not update button text:', error);
+                }
+            }
+        };
+
+        window.addEventListener('message', messageHandler);
+    }
+}
+
+function gghhhi4jkl7sdsdfhjjsdfij(kioskWindow, tool) {
+    console.log('🎯 Creating persistent kiosk button');
+
+    const button = kioskWindow.document.createElement('div');
+    button.id = 'ecom-persistent-kiosk-button';
+    button.innerHTML = `
+        <div style="
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            z-index: 999999;
+            box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3);
+            transition: all 0.3s ease;
+            user-select: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            animation: slideInRight 0.3s ease;
+        " onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 30px rgba(99, 102, 241, 0.4)'" onmouseout="this.style.transform='translateY(0px)'; this.style.boxShadow='0 4px 20px rgba(99, 102, 241, 0.3)'" onclick="switchToNormalWindow()">
+            <div style="
+                width: 8px;
+                height: 8px;
+                background: #10b981;
+                border-radius: 50%;
+                animation: pulse 2s infinite;
+            "></div>
+            <span id="button-text">🔒 Secure Kiosk</span>
+            <span style="opacity: 0.7;">→ Normal</span>
+        </div>
+
+        <style>
+            @keyframes slideInRight {
+                from {
+                    transform: translateX(100%);
+                    opacity: 0;
+                }
+                to {
+                    transform: translateX(0);
+                    opacity: 1;
+                }
+            }
+
+            @keyframes pulse {
+                0%, 100% { 
+                    transform: scale(1); 
+                    opacity: 1; 
+                }
+                50% { 
+                    transform: scale(1.2); 
+                    opacity: 0.8; 
+                }
+            }
+        </style>
+    `;
+
+    kioskWindow.switchToNormalWindow = function() {
+        console.log('🪟 Switching to normal window from persistent button');
+        window.parent.postMessage({
+            type: 'SWITCH_TO_NORMAL',
+            url: kioskWindow.location.href
+        }, '*');
+    };
+
+    kioskWindow.document.body.appendChild(button);
+    console.log('✅ Persistent kiosk button created');
+}
+
+function gghhhi4jkl7sdsdfsdz(kioskWindow, dashboardUrl) {
+    const button = kioskWindow.document.getElementById('ecom-persistent-kiosk-button');
+    if (button) {
+        const buttonText = button.querySelector('#button-text');
+        const pulseIndicator = button.querySelector('div[style*="pulse"]');
+
+        if (buttonText) {
+            buttonText.textContent = '✅ Login Success';
+        }
+
+        if (pulseIndicator) {
+            pulseIndicator.style.background = '#10b981';
+        }
+
+        kioskWindow.switchToNormalWindow = function() {
+            console.log('🪟 Switching to normal window (post-login)');
+            window.parent.postMessage({
+                type: 'SWITCH_TO_NORMAL_AFTER_LOGIN',
+                url: dashboardUrl
+            }, '*');
+        };
+
+        console.log('✅ Button updated for login success');
+    }
+}
+
+window.addEventListener('message', (event) => {
+    if (event.data.type === 'SWITCH_TO_NORMAL' || event.data.type === 'SWITCH_TO_NORMAL_AFTER_LOGIN') {
+
+        const kioskWindows = window.frames;
+        for (let i = 0; i < kioskWindows.length; i++) {
+            try {
+                if (kioskWindows[i].name && kioskWindows[i].name.includes('ECOM_KIOSK_')) {
+                    kioskWindows[i].close();
+                }
+            } catch (e) {}
+        }
+
+        setTimeout(() => {
+            window.open(event.data.url, '_blank');
+        }, 100);
+    }
+});
+
+        function openTool(tool) {
+            window.open(tool.url, '_blank');
+        }
+
+        function copyToolUrl(url) {
+            navigator.clipboard.writeText(url).then(() => {
+
+                const feedback = document.createElement('div');
+                feedback.style.cssText = `
+                    position: fixed;
+                    top: 20px;
+                    right: 20px;
+                    background: #10b981;
+                    color: white;
+                    padding: 12px 20px;
+                    border-radius: 8px;
+                    z-index: 1000;
+                    animation: slideInRight 0.3s ease;
+                `;
+                feedback.textContent = 'URL copied to clipboard!';
+                document.body.appendChild(feedback);
+                setTimeout(() => feedback.remove(), 3000);
+            });
+        }
+
+        function updateToolCount() {
+            document.getElementById('toolCount').textContent = TOOLS_DATA.length + '+';
+        }
+
+        function bindEvents() {
+
+            const searchBox = document.getElementById('searchBox');
+            searchBox.addEventListener('input', (e) => {
+                searchQuery = e.target.value;
+                gghhhi4jkl7sdsdfhj();
+            });
+
+            document.querySelectorAll('.view-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.view-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    currentView = btn.dataset.view;
+                    gghhhi4jkl7sdsdfhj();
+                });
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === '/' && document.activeElement !== searchBox) {
+                    e.preventDefault();
+                    searchBox.focus();
+                }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>
